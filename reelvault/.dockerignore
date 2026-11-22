@@ -1,0 +1,21 @@
+# Local secrets and state — mounted in at runtime instead
+.env
+session.json
+run.log
+run.pid
+reels.db
+reels.db-wal
+reels.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Helper scripts not needed inside the image
+diagnose.py
+diagnose2.py
+run.sh
+
+# Downloads live on a volume, never in the image
+/Dmp/

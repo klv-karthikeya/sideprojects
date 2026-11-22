@@ -1,0 +1,7 @@
+.env
+session.json
+*.db
+__pycache__/
+.venv/
+run.log
+run.pid

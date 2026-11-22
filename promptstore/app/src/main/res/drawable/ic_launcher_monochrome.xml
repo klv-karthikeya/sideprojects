@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour version for Android 13+ themed icons: page outline with the ">_" prompt -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FF000000"
+        android:pathData="M42,31h17l12,12v31a5,5 0 0 1 -5,5h-24a5,5 0 0 1 -5,-5v-38a5,5 0 0 1 5,-5zM59,31v8a4,4 0 0 0 4,4h8z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.4" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M45,51l6,5l-6,5M55,61h9" />
+</vector>

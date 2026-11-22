@@ -1,0 +1,18 @@
+services:
+  reels:
+    build: .
+    image: reels
+    container_name: reels
+    env_file: .env
+    environment:
+      # .env may carry host paths — force the in-container paths
+      DATABASE_URL: sqlite:////data/reels.db
+      DOWNLOAD_DIR: /downloads
+      SESSION_FILE: /data/session.json   # IG session survives rebuilds
+    volumes:
+      - reels-data:/data        # reels.db + session.json (persistent)
+      - /Dmp/reels:/downloads   # category folders on the host disk
+    restart: unless-stopped
+
+volumes:
+  reels-data:
